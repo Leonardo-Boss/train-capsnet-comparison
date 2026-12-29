@@ -1,0 +1,12 @@
+# Retraining environment (Windows server).
+# Derived from the import graph of train.py / model/ / utils/.
+# Install the CUDA build of torch/torchvision that matches the server GPU
+# driver first (see README_WINDOWS.md), then: pip install -r requirements.txt
+numpy
+pandas
+Pillow
+ptflops
+PyYAML
+opencv-python
+timm
+tensorboard

@@ -1,0 +1,9 @@
+arch,dataset,lr,weight_decay,gamma,warmup_frac,recon_factor,warmup_epochs,source,label_smoothing,drop_rate,drop_path_rate
+ecaps,cifar_10,0.003743,4.148e-05,0.99,0.1,0.01986,10,resultados/results-2 bayes,,,
+resnet18,cifar_10,0.001272,0.0004131,0.99,0.1,,10,resultados/results-2 bayes,0.1,,
+mobilenetv3,cifar_10,0.002183,0.01868,0.98,0.05,,5,resultados/results-2 bayes,0,0,
+deit_tiny,cifar_10,0.000461,0.0005488,0.98,0.1,,10,resultados/results-2 bayes,0,,0
+ecaps,dfire,0.004503,2.116e-05,0.99,0,0.05292,0,resultados/results-2 bayes,,,
+resnet18,dfire,0.0007337,0.01704,0.99,0.1,,10,resultados/results-2 bayes,0.1,,
+mobilenetv3,dfire,0.001485,0.001147,0.98,0.1,,10,resultados/results-2 bayes,0.1,0,
+deit_tiny,dfire,0.0001779,0.0007518,0.97,0.1,,10,resultados/results-2 bayes,0,,0
